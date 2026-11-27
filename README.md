@@ -152,3 +152,7 @@ spicetify/puenteAirPlay.js  Extensión de Spicetify (botón en Spotify)
 Info.plist                  Bundle de la app (LSUIElement, permiso de captura de audio)
 build.sh                    Compila sin Xcode; `install` la copia a ~/Applications
 ```
+
+## Licencia
+
+[MIT](LICENSE)
