@@ -9,6 +9,16 @@ Mandá **solo Spotify** a un HomePod (o cualquier parlante AirPlay) desde la Mac
 - El resto de la Mac (videos, notificaciones, llamadas) sigue sonando en los parlantes.
 - El ícono de la barra de menú es el selector de altavoces de macOS: click izquierdo para elegir el HomePod, click derecho para el menú.
 
+## Capturas
+
+**El botón de AirPlay en la barra de Spotify** (en verde cuando está enviando):
+
+![Botón de AirPlay en la barra de reproducción de Spotify](docs/spotify-boton.png)
+
+| Click izquierdo en <img src="docs/barra.png" height="22" alt="ícono"> — elegir altavoz | Click derecho — menú de la app |
+|---|---|
+| ![Lista de altavoces AirPlay](docs/altavoces.png) | ![Menú de Puente AirPlay](docs/menu.png) |
+
 ## Por qué hace falta
 
 Spotify en Mac no soporta AirPlay y el HomePod no soporta Spotify Connect. La única opción de fábrica es mandar **todo** el audio de la Mac al HomePod.
